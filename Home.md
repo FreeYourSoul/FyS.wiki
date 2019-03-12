@@ -1,0 +1,1 @@
+This is the wiki of the second architecture version of FyS (FreeYourSoul) MMORPG Server, the first one beeing deprecated because of a non-scalable architecture (too focus on high performance, forgetting the big picture). The work done on this server can be found [here](https://github.com/FreeYourSoul/DEPRECATED_FreeYourSoul_Server/wiki/FySGateway)
